@@ -1,1 +1,1 @@
-test
+First we have to follow the instructions on the README file on https://github.com/chili-epfl/qml-chilitags/tree/qt5.4_camera (it is the branch qt5.4_camera and not the master branch). Then if we want to create a new project, we can create one in the 'sample' folder in 'qml-chilitags'.  
