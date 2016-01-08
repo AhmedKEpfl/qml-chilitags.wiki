@@ -1,4 +1,4 @@
-If you want to add a tag-url pair without coding then you have to open the file 'test.txt' which looks like this:
+If you want to add a tag-url pair without coding then you have to open the file 'tags.txt' which looks like this:
 
 tag_33
 http://www.jeuxvideo.com/
